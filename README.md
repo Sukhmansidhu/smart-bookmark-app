@@ -31,10 +31,9 @@ GitHub Repo: https://github.com/Sukhmansidhu/smart-bookmark-app
 
 The app uses Supabase credentials stored in environment variables:
 
-```
 NEXT_PUBLIC_SUPABASE_URL=https://dnlshrkrhroqjgjkcsds.supabase.co
 NEXT_PUBLIC_SUPABASE_ANON_KEY=sb_publishable_yni-ZqlyKsq20Dhi0HNrDg_wafVQOHB
-```
+
 
 ---
 

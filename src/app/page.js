@@ -101,7 +101,7 @@ export default function Home() {
     return (
       <main className="min-h-screen flex items-center justify-center bg-gray-100">
         <div className="bg-white p-6 rounded-lg shadow w-full max-w-sm">
-          <h1 className="text-xl font-semibold mb-4 text-center">
+          <h1 className="text-xl text-gray-600 font-semibold mb-4 text-center">
             Smart Bookmark App
           </h1>
           <button
@@ -119,7 +119,7 @@ export default function Home() {
     <main className="min-h-screen bg-gray-100 py-10">
       <div className="max-w-xl mx-auto bg-white rounded-lg shadow p-6">
         <div className="flex justify-between items-center mb-6">
-          <h1 className="text-xl font-semibold">My Bookmarks</h1>
+          <h1 className="text-xl text-gray-600 font-semibold">My Bookmarks</h1>
           <button
             onClick={signOut}
            className="text-lg font-bold text-gray-600 hover:text-black underline underline-offset-4 transition"
